@@ -4318,5 +4318,35 @@
         "change_pct": -1.164
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "fetched_at_utc": "2026-12-15T23:08:29Z",
+    "indicators": {
+      "brent": {
+        "label": "Brent Crude Oil",
+        "unit": "USD/bbl",
+        "value": 81.9,
+        "prev_close": 84.78,
+        "change": -2.88,
+        "change_pct": -3.397
+      },
+      "wti": {
+        "label": "WTI Crude Oil",
+        "unit": "USD/bbl",
+        "value": 76.12,
+        "prev_close": 77.52,
+        "change": -1.4,
+        "change_pct": -1.806
+      },
+      "tasi": {
+        "label": "Tadawul All Share (TASI)",
+        "unit": "pts",
+        "value": 9906.55,
+        "prev_close": 9992.91,
+        "change": -86.36,
+        "change_pct": -0.864
+      }
+    }
   }
 ]
